@@ -14,6 +14,5 @@
   <content>InformationRegister.Инциденты</content>
   <content>InformationRegister.ИнцидентыКОбработкеLlm</content>
   <content>InformationRegister.ДанныеОбъектовСопровождения</content>
-  <content>DataProcessor.ТестЗапросовLLM</content>
   <parentSubsystem>Subsystem.Сопровождение</parentSubsystem>
 </mdclass:Subsystem>

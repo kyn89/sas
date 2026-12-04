@@ -764,8 +764,6 @@
   <dataProcessors>DataProcessor.mcp_РесурсОписаниеСинтаксисаВстроенногоЯзыка</dataProcessors>
   <dataProcessors>DataProcessor.mcp_ВыполнениеЗапросов</dataProcessors>
   <dataProcessors>DataProcessor.mcp_ИнструментДанныеОКонфигурацииКлиента</dataProcessors>
-  <dataProcessors>DataProcessor.ТестЗапросовLLM</dataProcessors>
-  <dataProcessors>DataProcessor.Тест</dataProcessors>
   <dataProcessors>DataProcessor.mcp_РесурсОписаниеКонфигурацииКлиента</dataProcessors>
   <dataProcessors>DataProcessor.mcp_ИнструментДанныеОКонфигурации</dataProcessors>
   <dataProcessors>DataProcessor.НастройкиПользователей</dataProcessors>
