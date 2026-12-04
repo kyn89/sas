@@ -1592,6 +1592,10 @@
           <dataPath xsi:type="form:DataPath">
             <segments>Объект.ПрисоединенныеФайлы.Файл</segments>
           </dataPath>
+          <handlers>
+            <event>Click</event>
+            <name>ПрисоединенныеФайлыФайлНажатие</name>
+          </handlers>
           <extendedTooltip>
             <name>ПрисоединенныеФайлыФайлРасширеннаяПодсказка</name>
             <id>39</id>
