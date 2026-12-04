@@ -710,6 +710,7 @@
   <catalogs>Catalog.СтавкиНДС</catalogs>
   <catalogs>Catalog.УпаковкиЕдиницыИзмерения</catalogs>
   <catalogs>Catalog.ХарактеристикиНоменклатуры</catalogs>
+  <catalogs>Catalog.Тест</catalogs>
   <documents>Document.Ракета_ИнтеграционныйДокумент</documents>
   <documents>Document.Инцидент</documents>
   <enums>Enum.Ракета_ВидыСервисов</enums>
