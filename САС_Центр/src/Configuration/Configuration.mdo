@@ -648,7 +648,6 @@
   <constants>Constant.СтандартныеПодсистемыВАвтономномРежиме</constants>
   <constants>Constant.ХранитьФайлыВТомахНаДиске</constants>
   <constants>Constant.УдалитьНастройкиВходаПользователей</constants>
-  <constants>Constant.Ntcn</constants>
   <commonForms>CommonForm.БлокировкаРаботыСВнешнимиРесурсами</commonForms>
   <commonForms>CommonForm.Вопрос</commonForms>
   <commonForms>CommonForm.ВопросОбУстановкеВнешнейКомпоненты</commonForms>
@@ -711,7 +710,6 @@
   <catalogs>Catalog.СтавкиНДС</catalogs>
   <catalogs>Catalog.УпаковкиЕдиницыИзмерения</catalogs>
   <catalogs>Catalog.ХарактеристикиНоменклатуры</catalogs>
-  <catalogs>Catalog.Тест</catalogs>
   <documents>Document.Ракета_ИнтеграционныйДокумент</documents>
   <documents>Document.Инцидент</documents>
   <enums>Enum.Ракета_ВидыСервисов</enums>
