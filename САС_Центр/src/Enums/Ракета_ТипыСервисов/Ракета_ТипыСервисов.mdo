@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a8946f4-a08e-4aac-9436-fd9c00e3b775">
+  <producedTypes>
+    <refType typeId="f1dbc22d-545a-4ddb-888c-c9cfce6c1162" valueTypeId="bc574e20-0e49-4eac-9bfd-01c3d4b9bbcc"/>
+    <listType typeId="6574c059-8ac5-4c9b-a5ab-9c3e2cf6cbee" valueTypeId="4796943c-9931-4837-b40b-b76a0fef9789"/>
+    <managerType typeId="d1e91f16-5de8-47b6-a088-4c57908841df" valueTypeId="be681cc8-e31d-4544-a5a5-c7ca6642f0c3"/>
+  </producedTypes>
+  <name>Ракета_ТипыСервисов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы сервисов (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="26672e84-6bc7-4203-89cc-5497e3ee51d9">
+    <name>Тестовый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестовый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="09320413-6024-41b0-b8e9-00f770038cc7">
+    <name>Продуктивый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продуктивый</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11a896a8-91df-4e39-884d-849ed1bbc038">
+  <producedTypes>
+    <objectType typeId="4661caff-bfca-4605-a4a8-ef67467f9be8" valueTypeId="0c56bbd8-2d5a-457a-9d79-e8117d483d02"/>
+    <managerType typeId="07f106e2-13e2-4e7f-a82c-e4a188e47241" valueTypeId="ef5698d7-ffa9-47bb-baa6-c28ca757ba16"/>
+  </producedTypes>
+  <name>Ракета_РегистрацияВОчередиКОбработке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация в очереди к обработке (Ракета)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.Ракета_РегистрацияВОчередиКОбработке.Form.Форма</defaultForm>
+  <attributes uuid="767784e0-6340-4621-b0f5-ed12c81e2c8e">
+    <name>ПолноеИмяОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное имя объекта</value>
+    </synonym>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="ec6edb35-3584-4299-ab71-3b1654a6544e">
+    <name>БизнесПроцесс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бизнес-процесс</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Ракета_БизнесПроцессы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <forms uuid="48398b5c-1887-4de6-8e65-8c59242b1bf3">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

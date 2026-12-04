@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd4b85c7-916a-40ac-9a14-971bb0902ab7">
+  <producedTypes>
+    <refType typeId="f7f96f52-4712-44e3-abd5-3192e68a0204" valueTypeId="3cd180a7-20fc-4231-9fb2-77c54f1c1264"/>
+    <listType typeId="7a808085-2778-4aeb-a214-8273a71cb2d8" valueTypeId="49eba661-982a-4612-953c-0150faf7df89"/>
+    <managerType typeId="da3645b5-b23c-41f1-af3f-8ae9b9356dcb" valueTypeId="fc83f3d3-3e64-41f8-86b0-837ba070aa61"/>
+  </producedTypes>
+  <name>Ракета_СтатусыБизнесПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы документов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ae0c0635-6dcb-44fc-ac18-70c505a2fce3">
+    <name>Черновик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Черновик</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="aabd0a9f-2b91-434a-b153-f4b75c940f3b">
+    <name>ОжидаетОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидает обработки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b873e7c6-648d-4805-b0ac-34777013ff3f">
+    <name>ВОбработке</name>
+    <synonym>
+      <key>ru</key>
+      <value>В обработке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="929bb45c-f2b4-47e5-a9cb-657dff853059">
+    <name>Обработан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработан</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="47d2a8bc-b8de-4720-9474-c1cba12f195c">
+    <name>ОбработанЧастично</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработан частично</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ead89864-a469-4a40-93c6-fd73560118c4">
+    <name>ОбработкаНеТребуется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработка не требуется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d558b9c2-67eb-45d7-8980-82348d98ed45">
+    <name>ОбработанСОшибкой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработан с ошибкой</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6b51a0ee-5866-4c3f-8d13-a52588708e29">
+    <name>Аннулирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аннулирован</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

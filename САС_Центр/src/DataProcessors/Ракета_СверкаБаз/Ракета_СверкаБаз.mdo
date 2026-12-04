@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3bdd712-003e-4718-ab14-ae2d803c4bf8">
+  <producedTypes>
+    <objectType typeId="fd81376f-c2da-4624-884e-8f7a95f2c09c" valueTypeId="c1e5c750-6d69-49e2-807e-0de28b7cd87e"/>
+    <managerType typeId="d2f51a8d-3568-4aaf-bc80-2169bc452464" valueTypeId="123ba44e-4c30-48d0-a3a6-d719b8b1b555"/>
+  </producedTypes>
+  <name>Ракета_СверкаБаз</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка баз (Ракета)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.Ракета_СверкаБаз.Form.Форма</defaultForm>
+  <forms uuid="5c4805c4-ae33-4bf3-8b02-af091ee2325f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="3336094b-4760-4444-bdf2-9544f6c556a9">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

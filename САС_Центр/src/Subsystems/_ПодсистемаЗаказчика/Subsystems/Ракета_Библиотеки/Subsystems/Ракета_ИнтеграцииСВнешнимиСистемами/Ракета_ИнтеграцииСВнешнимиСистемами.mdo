@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ced3b45-b5f6-408c-8919-4616d0d0eeaf">
+  <name>Ракета_ИнтеграцииСВнешнимиСистемами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграции с внешними системами (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Document.Ракета_ИнтеграционныйДокумент</content>
+  <content>Report.Ракета_АнализОчередиИнтеграционныхДокументов</content>
+  <content>Role.Ракета_ЧтениеИнтеграционныйДокумент</content>
+  <content>Role.Ракета_ДобавлениеИзменениеИнтеграционныйДокумент</content>
+  <content>InformationRegister.Ракета_ИдентификаторыВоВнешнихСистемах</content>
+  <content>InformationRegister.Ракета_ТоварыИнтеграционногоДокумента</content>
+  <content>InformationRegister.Ракета_СерииИнтеграционногоДокумента</content>
+  <content>InformationRegister.Ракета_СрокиГодностейИнтеграционногоДокумента</content>
+  <content>CommonModule.Ракета_Обмен3PLСервер</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

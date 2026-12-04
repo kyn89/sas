@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="518d79cf-9332-40d6-87d7-15e247ee7581">
+  <producedTypes>
+    <objectType typeId="f272c705-b0e1-4912-aebc-0a1dde43eabc" valueTypeId="a9b6e9c0-3bc4-49b4-9471-20ec449870ff"/>
+    <refType typeId="40979aa0-fa85-437a-a2e1-1f8e5fe21dca" valueTypeId="55a7c161-7b90-4eac-8d87-3e9b0830f00b"/>
+    <selectionType typeId="cca57436-2ae6-4302-98ab-4597a9ffbef1" valueTypeId="d57c5606-fe0e-49fc-8f27-09117cfd8124"/>
+    <listType typeId="fad852a5-c82c-439d-87f0-46bd7f0a6f93" valueTypeId="00af4f0a-b8ec-4787-89c9-5d5f3a137e2b"/>
+    <managerType typeId="f64e9b8e-e063-4db2-ba3f-58a460863fdb" valueTypeId="cb0ba628-d132-4224-b2ec-5db5d94f3d11"/>
+  </producedTypes>
+  <name>Партнеры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Партнеры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Партнеры.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Партнеры.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

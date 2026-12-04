@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9613457b-4518-4bfa-bf64-76b53a3fe83c">
+  <producedTypes>
+    <refType typeId="5b17986e-18bc-4f2b-bf39-544e89174a9f" valueTypeId="7be2831a-8c72-4328-8627-e982dc390c9c"/>
+    <listType typeId="c40edcb8-2009-4cdc-aa5d-d02da2fdcf9d" valueTypeId="8fec5bbe-d637-43dc-8453-8e9ab38b2f7b"/>
+    <managerType typeId="05ec7704-2635-46a9-8f72-4f4981d5dde4" valueTypeId="3871a00f-3e76-492f-996e-a49b87933bb2"/>
+  </producedTypes>
+  <name>Ракета_СостоянияПотоков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния потоков (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="89082725-27cf-4cda-a384-1cc6ebaa699d">
+    <name>ВОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>В очереди</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1d804840-453f-44ae-894e-875af43df49f">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="370bac51-16e9-4bec-81d0-13a74bb1846e">
+    <name>Выполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7eddbc69-feb3-4d4a-9d05-11037bd2ffb9">
+    <name>УпалСОшибкой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Упал с ошибкой</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="723304f5-629f-4262-a3a6-22fd1f148257">
+    <name>Отменен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отменен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

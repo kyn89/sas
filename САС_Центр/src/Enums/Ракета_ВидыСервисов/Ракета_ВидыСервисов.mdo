@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3c31d30e-b89b-498a-b2b1-ee14926474e2">
+  <producedTypes>
+    <refType typeId="bca9acc5-081e-44c2-9bdf-17afdaa2388b" valueTypeId="24a0272a-efd7-4f62-92b6-da84f207d180"/>
+    <listType typeId="4f370f42-6b8f-4e19-bc13-7216c6bff0d1" valueTypeId="c10a75e7-953c-4bc5-b826-855b29578f75"/>
+    <managerType typeId="28fbfc00-df04-4a20-a6cf-40ed9bc6f811" valueTypeId="80b1a50d-0427-4cfd-9d90-bd5e48227b6a"/>
+  </producedTypes>
+  <name>Ракета_ВидыСервисов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды сервисов (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="828415bd-ba72-4ffe-a2c0-95236a47e44e">
+    <name>FMLogistic</name>
+    <synonym>
+      <key>ru</key>
+      <value>FMLogistic (3PL)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e2d2e98d-9301-46be-8103-4b6f469f329e">
+    <name>КонтурДиадок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контур.Диадок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1df12b4a-5537-44d4-a79b-61d09cf0f293">
+    <name>КонтурEDI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контур.EDI</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6ad3b5fc-1b18-4e56-9be9-f32f6765317f">
+    <name>OZON</name>
+    <synonym>
+      <key>ru</key>
+      <value>OZON</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bf3e20f3-ac60-478e-93da-2d0c084cc35f">
+    <name>Wildberries</name>
+    <synonym>
+      <key>ru</key>
+      <value>Wildberries</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d8060979-ec71-41f3-9d67-4fd52d133029">
+    <name>Прочий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прочий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

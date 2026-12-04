@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37d99009-e0cf-4c72-add2-1be03cf8a4d2">
+  <producedTypes>
+    <objectType typeId="b0ab0072-bb01-456d-a0e1-fd07522f1f01" valueTypeId="04d79d9c-f56f-4e8f-9d35-f77e0691307c"/>
+    <managerType typeId="d0bcf8fb-6d30-4662-8c2b-eeeaa640e019" valueTypeId="9a615b0b-e00a-484d-bdf4-f61dfebbc431"/>
+  </producedTypes>
+  <name>Ракета_АнализЛогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ логов (Ракета)</value>
+  </synonym>
+  <mainDataCompositionSchema>Report.Ракета_АнализЛогов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="af8840c7-f3fa-47c1-a4f3-8176d1ef8823">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="926d756d-ed76-4ade-be9c-df9d636f46ff">
+    <name>ОткрытьАнализЛогов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Анализ логов</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="532c752e-09e8-4b88-b09d-d4ce1c2c9225">
+  <name>Ракета_МодификацияКонфигурацииПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модификация конфигурации повт исп (Ракета)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

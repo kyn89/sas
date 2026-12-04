@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fa7d4441-96da-486d-a341-184c78d2a0dd">
+  <name>ВыполнениеРегламентногоЗаданияОтправкаЗапросовYandexGPT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполнение регламентного задания «Отправка запросов YandexGPT»</value>
+  </synonym>
+</mdclass:Role>

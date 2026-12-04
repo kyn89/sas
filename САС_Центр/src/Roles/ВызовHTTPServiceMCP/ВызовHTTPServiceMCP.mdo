@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44117f1b-ae13-4a9b-8f9b-31499eefe4d1">
+  <name>ВызовHTTPServiceMCP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вызов HTTP-сервиса mcp</value>
+  </synonym>
+</mdclass:Role>

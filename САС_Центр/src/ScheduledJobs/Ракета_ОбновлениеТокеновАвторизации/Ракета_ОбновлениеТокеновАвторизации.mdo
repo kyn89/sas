@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d48a383f-28e6-483b-b164-8c767c22aa8c">
+  <name>Ракета_ОбновлениеТокеновАвторизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление токенов авторизации (Ракета)</value>
+  </synonym>
+  <methodName>CommonModule.Ракета_РегламентныеЗадания.Ракета_ОбновитьТокеныАвторизации</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

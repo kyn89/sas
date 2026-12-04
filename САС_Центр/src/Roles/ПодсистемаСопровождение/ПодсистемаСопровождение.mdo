@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee062da7-bdeb-4ea9-999e-fcc8825f0bb9">
+  <name>ПодсистемаСопровождение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема Сопровождение</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60c6e2f5-9c4a-4b34-893a-e97ac7db479c">
+  <producedTypes>
+    <objectType typeId="57f6d47c-ce0a-49e0-bc96-54a4491949db" valueTypeId="0db9bb3d-255d-486b-adf9-4835c4f24207"/>
+    <managerType typeId="91dabda4-c24b-422e-9882-3016a3576c7b" valueTypeId="0c80fb13-d610-4373-8ce8-d3a608cb8d20"/>
+  </producedTypes>
+  <name>Ракета_ШаблонТиповогоОтчета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблон типового отчета (Ракета)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Ракета_ШаблонТиповогоОтчета.Template.ПустаяСхема</mainDataCompositionSchema>
+  <attributes uuid="5414bc3a-fa50-495f-b2bf-98923f280c3a">
+    <name>РасширеннаяНастройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расширенная настройка</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <templates uuid="c14c975f-253d-4c60-ba22-1ccf13a635c8">
+    <name>ПустаяСхема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пустая схема</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="38cae67a-99f4-4788-b8c0-76475898852c">
+    <name>Схема1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема1</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="e3d931bf-bfee-48a3-851a-7387c7c61979">
+    <name>Схема2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема2</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

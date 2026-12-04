@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb4edbdd-0c27-4dc0-a614-60380e015810">
+  <producedTypes>
+    <selectionType typeId="78b42248-7ebd-4102-afff-77a0c2bc0e45" valueTypeId="5e37be37-6c7f-43b3-bdd8-6bd9f61d3883"/>
+    <listType typeId="c6887c41-f253-4aef-889c-0acab00f3671" valueTypeId="8119bb9a-ccc6-4b0a-bc9d-2f68fedc7ecb"/>
+    <managerType typeId="a118cb2f-6782-4433-a91e-a832e7bb6fe3" valueTypeId="356c14b1-a1b8-414f-85b3-31450318afe0"/>
+    <recordSetType typeId="541df3c1-d713-4fab-8792-2489b0b55b7b" valueTypeId="8bdc063c-037b-4824-9302-326ff5df2cf0"/>
+    <recordKeyType typeId="b8e9b82d-947a-4ce1-8064-4665c1eaa577" valueTypeId="b6a7d992-d319-4c27-94f5-d31c06c4d604"/>
+    <recordType typeId="dd388f17-4e3f-46af-9755-cd70a3a73808" valueTypeId="e58d4de7-3090-4de1-b6b3-05befaa9330e"/>
+    <recordManagerType typeId="aaf3a5b4-a918-438c-8591-aaadc6fb069e" valueTypeId="14862a57-5f89-4585-b699-99bc9c88b90a"/>
+  </producedTypes>
+  <name>Ракета_СерииИнтеграционногоДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Серии интеграционного документа (Ракета)</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d0c703af-3042-4d77-8dec-295e41cbf18f">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="67766848-cb20-4246-97e4-5cb37c61577e">
+    <name>Характеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ХарактеристикиНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3118ae01-4823-44ce-ae55-5a2415914dc7">
+    <name>Серия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СерииНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2df4ac93-7890-491f-85ab-e2f297efbbdb">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Ракета_ИнтеграционныйДокумент</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f3e432de-1dfb-4ee4-a8be-7c58683fa92f">
+    <name>ПорядковыйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порядковый номер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58066a19-9ab7-4c85-b6ff-41d6ede15447">
+  <producedTypes>
+    <refType typeId="2698e328-74c7-4b9b-b37b-b478a945fe02" valueTypeId="52b64b90-d0a2-4492-aa73-540640d942e7"/>
+    <listType typeId="d2596782-13b0-4261-a21f-554cc3afe749" valueTypeId="797a497b-d9b4-47aa-a152-e345511a73f1"/>
+    <managerType typeId="e0982901-f890-43bd-a226-407968212609" valueTypeId="b5c5899e-fffa-40b5-8165-e1e975884395"/>
+  </producedTypes>
+  <name>Ракета_ТипыАвторизацииВСервисах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы авторизации в сервисах (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="188c6dad-16f6-48d8-9000-76174cda4f62">
+    <name>БезАвторизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без авторизации</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="82f34977-f1c7-4c87-8793-7f0d27fb7470">
+    <name>АвторизацияПоЛогинуИПаролю</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация по логину и паролю</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="49ba52d9-b643-4d46-99cb-2feafa318146">
+    <name>АвторизацияПоДоменнойУчетнойЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация по доменной учетной записи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4a3b6e42-a553-49ce-8adc-6e380c14b83a">
+    <name>АвторизацияПоКлючуAPI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация по ключу API</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b3c4e1c8-6d2d-4474-b6b7-c1ea6946e564">
+    <name>АвторизацияПоТокену</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация по токену</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="81191eb0-7a32-4ce4-b71b-292c7feb85bc">
+    <name>АвторизацияЧерезOAuth</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация через OAuth</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e1c9c5ca-7b23-4a02-a2eb-9042bead8478">
+    <name>АвторизацияЧерезAWSSignature</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация через AWS Signature</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fbc42708-af11-41eb-a5b8-2d31a0186893">
+    <name>ДругойВариант</name>
+    <synonym>
+      <key>ru</key>
+      <value>Другой вариант</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

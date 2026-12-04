@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="93705f6a-e33c-4755-889d-e8f58dc918bc">
+  <name>Ракета_ПредопределенныеЗначения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предопределенные значения (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.Ракета_ПредопределенныеЗначения</content>
+  <content>CommonModule.Ракета_ПовтИсп</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

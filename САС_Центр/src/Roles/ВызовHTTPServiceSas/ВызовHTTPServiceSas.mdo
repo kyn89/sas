@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="24b2b8d6-cd98-43a9-ab96-0323bd066914">
+  <name>ВызовHTTPServiceSas</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вызов HTTP-сервиса sas</value>
+  </synonym>
+</mdclass:Role>

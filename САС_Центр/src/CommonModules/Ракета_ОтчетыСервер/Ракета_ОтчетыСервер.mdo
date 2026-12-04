@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc383464-ad32-4e3f-a3f2-5d854108f1fe">
+  <name>Ракета_ОтчетыСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчеты сервер (Ракета)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

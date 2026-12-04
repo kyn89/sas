@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce33b336-73fb-428b-9cd1-d6aa2ae9859e">
+  <name>Ракета_ИспользованиеСверкиБаз</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование сверки баз (Ракета)</value>
+  </synonym>
+</mdclass:Role>

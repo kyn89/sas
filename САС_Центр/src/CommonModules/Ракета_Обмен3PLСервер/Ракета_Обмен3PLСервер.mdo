@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c07cec34-bf42-4952-954e-9427227d03be">
+  <name>Ракета_Обмен3PLСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен 3PL (Ракета)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

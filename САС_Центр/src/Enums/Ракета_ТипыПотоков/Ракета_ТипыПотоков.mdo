@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="601b3878-194f-40ea-bf70-800278139a97">
+  <producedTypes>
+    <refType typeId="ef20890e-7ec2-4886-82ca-cf1d648f48f8" valueTypeId="b24a2fc1-4e17-4837-8876-913b25af02f2"/>
+    <listType typeId="1f84a8f2-2a64-403a-8191-dbb81f778882" valueTypeId="4fff6dc7-2fb2-453a-9125-2118fc0d7f94"/>
+    <managerType typeId="71d6c6df-d38d-49e1-86c0-75b937f6852d" valueTypeId="410e1ad6-3e9a-4428-80e4-2859895fde41"/>
+  </producedTypes>
+  <name>Ракета_ТипыПотоков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы потоков (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9186f78d-72d6-42f7-bd12-eb56e9b9cc44">
+    <name>Оркестратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оркестратор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e53ba4f8-b3c5-4cea-85ff-6f1ed6e476d0">
+    <name>РабочийПоток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочий поток</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

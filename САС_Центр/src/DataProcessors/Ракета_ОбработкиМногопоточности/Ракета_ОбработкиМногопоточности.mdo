@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5cfe0d7f-2465-4de7-8ad0-15ec3c6aeb6f">
+  <producedTypes>
+    <objectType typeId="4cf953ce-3ba0-4bfe-9fd1-2b222362ed58" valueTypeId="c78f45a8-286a-4dbb-993a-7e5fc335ba95"/>
+    <managerType typeId="c51de816-61bf-4402-9196-9e3548e2e237" valueTypeId="74bf4a00-57fb-4de1-9d90-8271ce335c82"/>
+  </producedTypes>
+  <name>Ракета_ОбработкиМногопоточности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработки многопоточности (Ракета)</value>
+  </synonym>
+  <defaultForm>DataProcessor.Ракета_ОбработкиМногопоточности.Form.Форма</defaultForm>
+  <attributes uuid="d662c69a-d00e-4ce9-8969-3d4ca8c737ac">
+    <name>КоличествоПотоков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество потоков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="6870d772-f0dc-46f0-a111-e0e814b4a2d9">
+    <name>КоличествоДанныхВПотоке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество данных в потоке</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="f23c5cdd-71d3-4eb5-aed2-89ed57210565">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

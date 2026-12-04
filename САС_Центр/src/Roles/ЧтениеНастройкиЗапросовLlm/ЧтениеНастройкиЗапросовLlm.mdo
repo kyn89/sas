@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="72db6a0b-d553-434c-92b2-4c5d813cb2f6">
+  <name>ЧтениеНастройкиЗапросовLlm</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение настроек запросов LLM</value>
+  </synonym>
+</mdclass:Role>

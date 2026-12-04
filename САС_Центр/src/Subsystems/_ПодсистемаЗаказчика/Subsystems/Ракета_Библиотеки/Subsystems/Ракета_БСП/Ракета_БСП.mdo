@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2df30708-50a3-4c3d-8c8c-d3cb136b2f93">
+  <name>Ракета_БСП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ракета БСП (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>InformationRegister.БезопасноеХранилищеДанных</content>
+  <content>InformationRegister.БезопасноеХранилищеДанныхОбластейДанных</content>
+  <content>CommonModule.БлокировкаРаботыСВнешнимиРесурсами</content>
+  <content>CommonModule.ДлительныеОперации</content>
+  <content>CommonModule.ДлительныеОперацииКлиент</content>
+  <content>CommonModule.ЗаполнениеДокументов</content>
+  <content>CommonModule.МодификацияКонфигурацииПереопределяемый</content>
+  <content>CommonModule.ОбщегоНазначения</content>
+  <content>CommonModule.ОбщегоНазначенияКлиентСервер</content>
+  <content>CommonModule.ОбщегоНазначенияСлужебныйКлиентСервер</content>
+  <content>CommonModule.ОтчетыКлиентСервер</content>
+  <content>CommonModule.ОценкаПроизводительности</content>
+  <content>CommonModule.ОценкаПроизводительностиВызовСервераПовтИсп</content>
+  <content>CommonModule.ОценкаПроизводительностиПовтИсп</content>
+  <content>CommonModule.ОценкаПроизводительностиСлужебный</content>
+  <content>CommonModule.ПодключаемыеКоманды</content>
+  <content>CommonModule.ПодключаемыеКомандыКлиент</content>
+  <content>CommonModule.ПодключаемыеКомандыКлиентСервер</content>
+  <content>CommonModule.Пользователи</content>
+  <content>CommonModule.СерверныеОповещения</content>
+  <content>CommonModule.СерверныеОповещенияКлиент</content>
+  <content>CommonModule.СтандартныеПодсистемыПовтИсп</content>
+  <content>CommonModule.СтандартныеПодсистемыСервер</content>
+  <content>CommonModule.СтроковыеФункцииКлиентСервер</content>
+  <content>CommonModule.УправлениеСвойствами</content>
+  <content>CommonModule.УправлениеСвойствамиКлиент</content>
+  <content>SessionParameter.РаботаСВнешнимиРесурсамиЗаблокирована</content>
+  <content>Role.ПолныеПрава</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.Номенклатура</content>
+  <content>Catalog.Организации</content>
+  <content>Catalog.Партнеры</content>
+  <content>Catalog.Пользователи</content>
+  <content>Catalog.СерииНоменклатуры</content>
+  <content>Catalog.Склады</content>
+  <content>Catalog.СтавкиНДС</content>
+  <content>Catalog.УпаковкиЕдиницыИзмерения</content>
+  <content>Catalog.ХарактеристикиНоменклатуры</content>
+  <content>InformationRegister.ДлительныеОперации</content>
+  <content>CommonModule.ЖурналРегистрации</content>
+  <content>CommonModule.ЖурналРегистрацииВызовСервера</content>
+  <content>CommonModule.ЖурналРегистрацииКлиент</content>
+  <content>CommonModule.ОбщегоНазначенияКлиент</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

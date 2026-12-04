@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcb5f4dd-7fcc-4c93-9e0d-a542eec7e819">
+  <name>_ПодсистемаЗаказчика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема заказчика (переименовать)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <subsystems>Ракета_Библиотеки</subsystems>
+</mdclass:Subsystem>

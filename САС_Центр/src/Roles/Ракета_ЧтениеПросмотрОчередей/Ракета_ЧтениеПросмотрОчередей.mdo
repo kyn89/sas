@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4482e40b-394b-423d-8892-f3a167a09377">
+  <name>Ракета_ЧтениеПросмотрОчередей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение и просмотр очередей (Ракета)</value>
+  </synonym>
+</mdclass:Role>

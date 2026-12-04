@@ -1,0 +1,1 @@
+// Авторство: https://github.com/codenull/log1c

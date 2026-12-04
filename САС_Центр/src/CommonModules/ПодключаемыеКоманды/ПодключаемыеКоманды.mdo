@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aa20e999-f85d-49ba-9128-e6a2ff7daa1e">
+  <name>ПодключаемыеКоманды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подключаемые команды</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b35bb434-6811-4bb6-bfde-a92dc8d1d0da">
+  <name>Ракета_НастройкиПодключенияКСервисам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки подключения к сервисам (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.Ракета_НастройкиПодключенийКСервисам</content>
+  <content>Role.Ракета_ДобавлениеИзменениеНастроекПодключенийКСервисам</content>
+  <content>Role.Ракета_ЧтениеНастроекПодключенийКСервисам</content>
+  <content>Enum.Ракета_ВидыТранспортаВСервисах</content>
+  <content>Enum.Ракета_ТипыСервисов</content>
+  <content>Enum.Ракета_ТипыАвторизацииВСервисах</content>
+  <content>Enum.Ракета_ВидыСервисов</content>
+  <content>ScheduledJob.Ракета_ОбновлениеТокеновАвторизации</content>
+  <content>InformationRegister.Ракета_ИдентификаторыВоВнешнихСистемах</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

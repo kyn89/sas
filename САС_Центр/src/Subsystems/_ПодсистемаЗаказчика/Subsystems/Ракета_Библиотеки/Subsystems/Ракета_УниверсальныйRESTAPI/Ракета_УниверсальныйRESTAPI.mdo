@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="967f54ba-7b88-4ae1-87b9-7a2966b68e02">
+  <name>Ракета_УниверсальныйRESTAPI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Универсальный REST-API (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>HTTPService.Ракета_Universal</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

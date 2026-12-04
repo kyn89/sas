@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55c3d230-5e5b-4f81-9712-77ccf63301dd">
+  <name>Ракета_МодификацияКонфигурации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модификация конфигурации (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.Ракета_МодификацияКонфигурацииКлиент</content>
+  <content>CommonModule.Ракета_МодификацияКонфигурацииПовтИсп</content>
+  <content>CommonModule.Ракета_МодификацияКонфигурацииСервер</content>
+  <content>CommonModule.МодификацияКонфигурацииПереопределяемый</content>
+  <content>CommonModule.Ракета_ИзменениеФормыСервер</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

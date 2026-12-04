@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b6179e64-39c7-485b-835a-7afe895d69e2">
+  <name>Ракета_Очереди</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очереди (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Enum.Ракета_СтатусыБизнесПроцессов</content>
+  <content>Catalog.Ракета_БизнесПроцессы</content>
+  <content>Catalog.Ракета_ВидыОпераций</content>
+  <content>InformationRegister.Ракета_ОчередьОбъектовКОбработке</content>
+  <content>CommonModule.Ракета_Клиент</content>
+  <content>CommonModule.Ракета_РегламентныеЗадания</content>
+  <content>CommonModule.Ракета_Сервер</content>
+  <content>Role.Ракета_РаботаСОчередями</content>
+  <content>Role.Ракета_ЧтениеПросмотрОчередей</content>
+  <content>CommonModule.Ракета_ОчередиСервер</content>
+  <content>Catalog.Ракета_ЭтапыБизнесПроцессов</content>
+  <content>InformationRegister.Ракета_ФайлыСообщений</content>
+  <content>Report.Ракета_АнализОчередиОбъектовКОбработке</content>
+  <content>ScheduledJob.Ракета_ДиспетчерОчередей</content>
+  <content>ScheduledJob.Ракета_УдалениеАрхивныхДанных</content>
+  <content>DataProcessor.Ракета_РегистрацияВОчередиКОбработке</content>
+  <content>DefinedType.Ракета_ОбъектОчередиКОбработке</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

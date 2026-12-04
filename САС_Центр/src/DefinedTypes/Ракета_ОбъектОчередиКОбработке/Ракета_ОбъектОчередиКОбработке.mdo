@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d168bc61-0f12-4d51-86ff-8b09b2801165">
+  <producedTypes>
+    <containerType typeId="0dcd30c3-9553-40d3-aa4b-ad09e029a4b0" valueTypeId="089dd3c4-3737-4e82-b85c-ee7c32fc4e44"/>
+  </producedTypes>
+  <name>Ракета_ОбъектОчередиКОбработке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект очереди к обработке (Ракета)</value>
+  </synonym>
+  <comment>Пока не используется</comment>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

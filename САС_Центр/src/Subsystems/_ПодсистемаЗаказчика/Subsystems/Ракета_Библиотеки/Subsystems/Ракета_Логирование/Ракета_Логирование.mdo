@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce3063f1-879f-4817-b124-f359c421b1f4">
+  <name>Ракета_Логирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Логирование (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.Ракета_ЛогированиеСервер</content>
+  <content>Role.Ракета_ПросмотрОтчетаАнализЛогов</content>
+  <content>ScheduledJob.Ракета_УдалениеНеактуальныхЛогов</content>
+  <content>Report.Ракета_АнализЛогов</content>
+  <content>DataProcessor.Ракета_Логирование</content>
+  <content>InformationRegister.Ракета_СообщенияЛогирования</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

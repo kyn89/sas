@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe3eb463-c979-4966-a175-6f100b3576e5">
+  <producedTypes>
+    <objectType typeId="296cadcc-dc96-46b3-8904-9c8df3517381" valueTypeId="374ed9bb-72eb-4090-96dc-34f649c46037"/>
+    <managerType typeId="6aea0b5b-3977-43fd-bd06-0ce046ba1757" valueTypeId="5616d9b7-9089-47b1-8877-c8f1600b208e"/>
+  </producedTypes>
+  <name>Ракета_Логирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Логирование (Ракета)</value>
+  </synonym>
+  <comment>Обработка предоставляет объект с программным интерфейсом для логирования информации в разные ресурсы: журнал регистрации, файл, регистр сведений, память (реквизит обработки).</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <attributes uuid="5d298e30-1f8d-420a-b934-7151fbebac6d">
+    <name>Событие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие</value>
+    </synonym>
+    <comment>Событие сообщений логов (имя лога).</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="7a2f1377-ce9d-4def-9fe7-df682c3666a5">
+    <name>УровеньЛогирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень логирования</value>
+    </synonym>
+    <comment>Имя уровня логирования.</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="de283cb3-44c9-49b0-8f28-8efecc2fc32f">
+    <name>Инициализирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инициализирован</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="916760ac-bb1f-4586-91c0-125a5135eadc">
+    <name>ОбъектМетаданныхЖР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект метаданных ЖР</value>
+    </synonym>
+    <comment>Используемый объект метаданных при записи в журнал регистрации.</comment>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="93e7f21d-3e2f-4f41-ab4b-ede76bb8724d">
+    <name>ДанныеЖР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные ЖР</value>
+    </synonym>
+    <comment>Данные используемые при записи в журнал регистрации.</comment>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="01541349-1b24-48ee-9b5a-af07c77d8ada">
+    <name>ТекстЛога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст лога</value>
+    </synonym>
+    <comment>Поле для хранения сообщений лога, при логировании в обработку (используется при отладке).</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2bf37353-e778-47ba-bb7b-a67c5115abdc">
+    <name>Отключен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отключен</value>
+    </synonym>
+    <comment>Флаг отключения лога, при его установке методы логирования не записывают сообщения в лог, отключают его.</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="d19f8b2a-e74b-4362-b7cf-bc62bbb68f77">
+    <name>ФайлЛога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл лога</value>
+    </synonym>
+    <comment>Реквизит для хранения объекта ЗаписьТекста, который используется при логировании в файл</comment>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="2549e0c9-6de4-4896-a09b-8a17d651ccd2">
+    <producedTypes>
+      <objectType typeId="3786c16c-0974-470f-8a20-e8f86404d9d5" valueTypeId="60b042b1-2be0-422e-94c3-9ed72cc9def9"/>
+      <rowType typeId="32d52816-76eb-41d5-bd9b-c55d128d7cbe" valueTypeId="85a3c9a0-5bfc-476c-b9b7-6dfd01e8231f"/>
+    </producedTypes>
+    <name>СпособыЛогирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Способы логирования</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="3a1ced2d-55c0-4118-9be5-90c629d393c2">
+      <name>ИмяСпособа</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя способа</value>
+      </synonym>
+      <comment>Имя способа логирования.</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="6e343974-67b4-4508-aa6e-116a24788322">
+      <name>Уровень</name>
+      <synonym>
+        <key>ru</key>
+        <value>Уровень</value>
+      </synonym>
+      <comment>Название уровня логирования.</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>16</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="6babe95a-3a45-43d0-a272-0559aaa49b3b">
+      <name>ШаблонСообщения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Шаблон сообщения</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="bf9e29f8-49f9-4582-9985-36b14c4035ed">
+      <name>ФорматДаты</name>
+      <synonym>
+        <key>ru</key>
+        <value>Формат даты</value>
+      </synonym>
+      <comment>Формат даты для шаблона сообщения.</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="dca8c130-04dd-4cc7-ae47-a17d8218eae0">
+      <name>ИмяФайла</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя файла</value>
+      </synonym>
+      <comment>Путь к файлу при логировании в файл.</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="83135a6e-71d0-4412-9401-fe845d4f28e4">
+    <producedTypes>
+      <objectType typeId="5fdaa3e0-e28d-4ef9-a116-b91dc775d918" valueTypeId="e55a278d-c572-4876-923a-613c9930c298"/>
+      <rowType typeId="c641c551-a165-46da-ba79-52b1b2a6e14b" valueTypeId="b6814440-508e-46fe-8d7b-32389fc8ec1d"/>
+    </producedTypes>
+    <name>СообщенияЛога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщения лога</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="30937652-a0d8-4c17-ab9c-f0108ab0f0d4">
+      <name>Дата</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="81a8814f-587e-46d0-851e-6a3ac0769edc">
+      <name>Уровень</name>
+      <synonym>
+        <key>ru</key>
+        <value>Уровень</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>16</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="1575261b-b837-4a12-9c02-09d90d0afccb">
+      <name>Сообщение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сообщение</value>
+      </synonym>
+      <comment>Таблица с сообщениями лога, которая используется при логировании в обработку (в оперативную память).</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+  </tabularSections>
+</mdclass:DataProcessor>

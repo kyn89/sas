@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="089c33fc-9c5e-4bea-9e72-6cdc26b38dbe">
+  <name>Ракета_Universal</name>
+  <synonym>
+    <key>ru</key>
+    <value>Universal (Ракета)</value>
+  </synonym>
+  <rootURL>raketa_universal</rootURL>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="65a1c916-71d0-418b-ba85-1ab8190e0030">
+    <name>ping</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ping</value>
+    </synonym>
+    <comment>Назначение: проверка связи</comment>
+    <template>/ping</template>
+    <methods uuid="35003f63-ea47-40d7-9f17-47ca25dff42f">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>pingGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="4567e803-cc4d-4d59-bdc3-12094fe8a7b0">
+    <name>execute</name>
+    <synonym>
+      <key>ru</key>
+      <value>Execute</value>
+    </synonym>
+    <comment>Назначение: выполнение любых запросов, операций, описанных в коде</comment>
+    <template>/execute/{operation}</template>
+    <methods uuid="4e995f00-5d4b-4d3f-bf89-58560cb188ff">
+      <name>POST</name>
+      <synonym>
+        <key>ru</key>
+        <value>POST</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>executePOST</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Идентификатор</dataPath>
+			<field>Идентификатор</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Объект</dataPath>
+			<field>Объект</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ответственный</dataPath>
+			<field>Ответственный</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Обработан</dataPath>
+			<field>Обработан</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Статус</dataPath>
+			<field>Статус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаРегистрации</dataPath>
+			<field>ДатаРегистрации</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УзелОбмена</dataPath>
+			<field>УзелОбмена</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоПопыток</dataPath>
+			<field>КоличествоПопыток</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатусВнешний</dataPath>
+			<field>СтатусВнешний</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОбработки</dataPath>
+			<field>ДатаОбработки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комментарий</dataPath>
+			<field>Комментарий</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>БизнесПроцесс</dataPath>
+			<field>БизнесПроцесс</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЭтапБизнесПроцесса</dataPath>
+			<field>ЭтапБизнесПроцесса</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительскийБизнесПроцесс</dataPath>
+			<field>РодительскийБизнесПроцесс</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительскийОбъект</dataPath>
+			<field>РодительскийОбъект</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерОтправленного</dataPath>
+			<field>НомерОтправленного</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументОснование</dataPath>
+			<field>ДокументОснование</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	Ракета_ОчередьОбъектовКОбработке.Объект КАК Объект,
+	Ракета_ОчередьОбъектовКОбработке.Идентификатор КАК Идентификатор,
+	Ракета_ОчередьОбъектовКОбработке.Статус КАК Статус,
+	Ракета_ОчередьОбъектовКОбработке.СтатусВнешний КАК СтатусВнешний,
+	Ракета_ОчередьОбъектовКОбработке.КоличествоПопыток КАК КоличествоПопыток,
+	Ракета_ОчередьОбъектовКОбработке.Обработан КАК Обработан,
+	Ракета_ОчередьОбъектовКОбработке.ДатаРегистрации КАК ДатаРегистрации,
+	Ракета_ОчередьОбъектовКОбработке.ДатаОбработки КАК ДатаОбработки,
+	Ракета_ОчередьОбъектовКОбработке.Ответственный КАК Ответственный,
+	Ракета_ОчередьОбъектовКОбработке.Комментарий КАК Комментарий,
+	Ракета_ОчередьОбъектовКОбработке.БизнесПроцесс КАК БизнесПроцесс,
+	Ракета_ОчередьОбъектовКОбработке.ЭтапБизнесПроцесса КАК ЭтапБизнесПроцесса,
+	Ракета_ОчередьОбъектовКОбработке.РодительскийБизнесПроцесс КАК РодительскийБизнесПроцесс,
+	Ракета_ОчередьОбъектовКОбработке.РодительскийОбъект КАК РодительскийОбъект,
+	Ракета_ОчередьОбъектовКОбработке.УзелОбмена КАК УзелОбмена,
+	Ракета_ОчередьОбъектовКОбработке.НомерОтправленного КАК НомерОтправленного,
+	Ракета_ИнтеграционныйДокумент.ДокументОснование КАК ДокументОснование
+{ВЫБРАТЬ
+	Объект.*,
+	Идентификатор,
+	Статус.*,
+	СтатусВнешний,
+	КоличествоПопыток,
+	Обработан,
+	ДатаРегистрации,
+	ДатаОбработки,
+	Ответственный.*,
+	Комментарий,
+	БизнесПроцесс.*,
+	ЭтапБизнесПроцесса.*,
+	РодительскийБизнесПроцесс.*,
+	РодительскийОбъект.*,
+	УзелОбмена.*,
+	НомерОтправленного,
+	ДокументОснование.*}
+ИЗ
+	РегистрСведений.Ракета_ОчередьОбъектовКОбработке КАК Ракета_ОчередьОбъектовКОбработке
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.Ракета_ИнтеграционныйДокумент КАК Ракета_ИнтеграционныйДокумент
+		ПО Ракета_ОчередьОбъектовКОбработке.Объект = Ракета_ИнтеграционныйДокумент.Ссылка
+{ГДЕ
+	Ракета_ОчередьОбъектовКОбработке.Объект.*,
+	Ракета_ОчередьОбъектовКОбработке.Идентификатор,
+	Ракета_ОчередьОбъектовКОбработке.Статус.*,
+	Ракета_ОчередьОбъектовКОбработке.СтатусВнешний,
+	Ракета_ОчередьОбъектовКОбработке.Обработан,
+	Ракета_ОчередьОбъектовКОбработке.ДатаРегистрации,
+	Ракета_ОчередьОбъектовКОбработке.ДатаОбработки,
+	Ракета_ОчередьОбъектовКОбработке.Ответственный.*,
+	Ракета_ОчередьОбъектовКОбработке.БизнесПроцесс.*,
+	Ракета_ОчередьОбъектовКОбработке.ЭтапБизнесПроцесса.*,
+	Ракета_ИнтеграционныйДокумент.ДокументОснование.*}</query>
+		<autoFillFields>false</autoFillFields>
+	</dataSet>
+	<settingsVariant>
+		<dcsset:name>Основная</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Анализ очереди</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Объект</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДокументОснование</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаРегистрации</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>БизнесПроцесс</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЭтапБизнесПроцесса</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Идентификатор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Статус</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СтатусВнешний</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаОбработки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Комментарий</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Обработан</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Ответственный</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ДатаРегистрации</dcsset:field>
+					<dcsset:orderType>Desc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Объект</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ДокументОснование</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

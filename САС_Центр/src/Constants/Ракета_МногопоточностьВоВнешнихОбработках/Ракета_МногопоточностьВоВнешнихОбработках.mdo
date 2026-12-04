@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76c1ad96-7dcf-46ad-a6fa-c27855302bd0">
+  <producedTypes>
+    <managerType typeId="b39be6bc-c6e2-4e53-a370-9d25a7ec3d4a" valueTypeId="9de56003-e7a4-45a2-a963-f5c28c4c9392"/>
+    <valueManagerType typeId="1a2bc339-0970-423a-8c58-41a80f615b40" valueTypeId="3ed2c256-396f-45e0-9e3d-79df740d8754"/>
+    <valueKeyType typeId="dc32e44f-b20f-4fc8-a0e4-ed980f38eff5" valueTypeId="bae4f646-6f43-48d4-a510-af7451a52e0b"/>
+  </producedTypes>
+  <name>Ракета_МногопоточностьВоВнешнихОбработках</name>
+  <synonym>
+    <key>ru</key>
+    <value>Многопоточность во внешних обработках (Ракета)</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

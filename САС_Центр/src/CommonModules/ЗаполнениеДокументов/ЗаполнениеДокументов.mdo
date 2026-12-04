@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a72512ae-5ce1-4da4-bd82-95bf2cdfaa88">
+  <name>ЗаполнениеДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заполнение документов</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

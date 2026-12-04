@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d910a6b3-ec58-4c29-aa7e-79662f1b9be9">
+  <name>ОбновлениеИнформационнойБазыСАС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление информационной базы САС</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

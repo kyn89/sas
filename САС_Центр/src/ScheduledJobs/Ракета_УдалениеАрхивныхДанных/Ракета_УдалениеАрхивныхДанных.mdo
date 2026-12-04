@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="395c566b-f189-42b9-a95f-011b44b78518">
+  <name>Ракета_УдалениеАрхивныхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удаление архивных данных (Ракета)</value>
+  </synonym>
+  <methodName>CommonModule.Ракета_РегламентныеЗадания.Ракета_УдалениеАрхивныхДанных</methodName>
+  <description>Удаление архивных данных (Ракета)</description>
+  <key>Ракета_УдалениеАрхивныхДанных</key>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

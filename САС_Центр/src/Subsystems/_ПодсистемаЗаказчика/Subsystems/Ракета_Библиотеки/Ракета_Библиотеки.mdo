@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cfd41309-fe68-4e67-9470-97d9537105b4">
+  <name>Ракета_Библиотеки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Библиотеки (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.Ракета_Клиент</content>
+  <content>CommonModule.Ракета_РегламентныеЗадания</content>
+  <content>CommonModule.Ракета_Сервер</content>
+  <subsystems>Ракета_КоннекторHTTP</subsystems>
+  <subsystems>Ракета_Логирование</subsystems>
+  <subsystems>Ракета_Многопоточность</subsystems>
+  <subsystems>Ракета_МодификацияКонфигурации</subsystems>
+  <subsystems>Ракета_НастройкиПодключенияКСервисам</subsystems>
+  <subsystems>Ракета_Очереди</subsystems>
+  <subsystems>Ракета_ФормированиеОтчетов</subsystems>
+  <subsystems>Ракета_БСП</subsystems>
+  <subsystems>Ракета_ИнтеграцииСВнешнимиСистемами</subsystems>
+  <subsystems>Ракета_ПредопределенныеЗначения</subsystems>
+  <subsystems>Ракета_УниверсальныйRESTAPI</subsystems>
+  <subsystems>Ракета_СверкаДанных</subsystems>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика</parentSubsystem>
+</mdclass:Subsystem>

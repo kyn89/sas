@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f734dbc-82e8-442a-93a5-53fb9146d359">
+  <producedTypes>
+    <objectType typeId="e6005d47-229d-4777-9127-00847c72af28" valueTypeId="33ec1600-ed1b-439e-902d-80557a266bb7"/>
+    <managerType typeId="fbf7ad83-dac1-444d-b94f-afe408f49246" valueTypeId="5148af8b-202c-42c2-b5ca-1e4b1dc1dce9"/>
+  </producedTypes>
+  <name>Ракета_АнализОчередиОбъектовКОбработке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ очереди объектов к обработке (Ракета)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

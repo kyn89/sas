@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="630f7526-90fb-4342-96c6-bbe28b6960d8">
+  <producedTypes>
+    <refType typeId="c6c865ba-e228-4af5-b478-21266fae938c" valueTypeId="02f9e581-18a9-4cff-9ef1-18166a23791c"/>
+    <listType typeId="4977e002-84e3-4c5c-a049-8be8b30ac6bd" valueTypeId="99236ec0-2c35-44f4-bd79-4499c7f60503"/>
+    <managerType typeId="518536e9-0d3d-47bf-9b8f-7bf27f5dc7b9" valueTypeId="11680adc-8a24-44b4-b730-d8fe13330e08"/>
+  </producedTypes>
+  <name>Ракета_ВидыТранспортаВСервисах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды транспорта в сервисах (Ракета)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="74e8edc8-6821-40ab-8f3c-0c735cc4a3ba">
+    <name>REST_API</name>
+    <synonym>
+      <key>ru</key>
+      <value>REST-API</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="baa930d0-cdb3-4443-be51-d71f8e085dcb">
+    <name>SOAP</name>
+    <synonym>
+      <key>ru</key>
+      <value>SOAP</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="90da1042-d097-4d11-b3a8-8ec6f5e740e5">
+    <name>COM</name>
+    <synonym>
+      <key>ru</key>
+      <value>COM</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ed264904-6926-4e93-805b-b5fb34358ae0">
+    <name>TCP</name>
+    <synonym>
+      <key>ru</key>
+      <value>TCP</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1f595a5c-9c8b-4b72-aa6a-e40613ed2a80">
+    <name>FTP</name>
+    <synonym>
+      <key>ru</key>
+      <value>FTP</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a0696e5b-7469-47db-bd73-ec8103bec7ee">
+    <name>EMail</name>
+    <synonym>
+      <key>ru</key>
+      <value>E-mail</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="57b3adfd-09b1-4280-98ed-304c433d0ca5">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="698b4645-7437-4d8b-bc4d-7512ebc7fbb9">
+    <name>ДругойВариант</name>
+    <synonym>
+      <key>ru</key>
+      <value>Другой вариант</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

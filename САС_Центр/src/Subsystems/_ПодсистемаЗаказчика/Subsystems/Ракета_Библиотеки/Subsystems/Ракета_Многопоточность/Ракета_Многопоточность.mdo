@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="913d709c-d57b-4577-9b37-1103b8197883">
+  <name>Ракета_Многопоточность</name>
+  <synonym>
+    <key>ru</key>
+    <value>Многопоточность (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>InformationRegister.Ракета_ЖурналПотоков</content>
+  <content>Enum.Ракета_СостоянияПотоков</content>
+  <content>Enum.Ракета_ТипыПотоков</content>
+  <content>Enum.Ракета_СостоянияФоновыхЗаданий</content>
+  <content>DataProcessor.Ракета_ОбработкиМногопоточности</content>
+  <content>CommonModule.Ракета_МногопоточностьСервер</content>
+  <content>FunctionalOption.Ракета_МногопоточностьВоВнешнихОбработках</content>
+  <content>Constant.Ракета_МногопоточностьВоВнешнихОбработках</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

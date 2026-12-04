@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80016ae5-1b95-48fb-a68f-ac66e8675ab7">
+  <name>Ракета_СверкаДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка данных (Ракета)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>DataProcessor.Ракета_СверкаБаз</content>
+  <content>HTTPService.Ракета_Universal</content>
+  <content>Role.Ракета_ИспользованиеСверкиБаз</content>
+  <parentSubsystem>Subsystem._ПодсистемаЗаказчика.Subsystem.Ракета_Библиотеки</parentSubsystem>
+</mdclass:Subsystem>

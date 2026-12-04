@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="260a22f7-13cd-454b-ba6a-85d76068d862">
+  <producedTypes>
+    <objectType typeId="29b01e33-8948-4c09-a9d1-2e41c5cc0bff" valueTypeId="91bcbb3a-1393-4591-892a-ff6a03aeb9e4"/>
+    <refType typeId="78d829bf-bd3a-4a0c-ad79-2b6664f7efef" valueTypeId="d53eea7f-cbcf-4be8-acf1-a7998c5a7a56"/>
+    <selectionType typeId="207b59f6-057a-4525-981c-99f6ff670d2b" valueTypeId="3272a763-d39b-4a86-ac19-f5c2f11f2fec"/>
+    <listType typeId="dc3b0f6b-1a28-496a-b9ae-3daad73d6295" valueTypeId="aafe9d80-ae5d-4b56-9f35-638852e56455"/>
+    <managerType typeId="4ae6cc1e-04f6-4266-9f1c-373dbfb2fbba" valueTypeId="655bcff4-92e8-42be-a066-a0b86b682064"/>
+  </producedTypes>
+  <name>Ракета_ЭтапыБизнесПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Этапы бизнес процессов (Ракета)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Ракета_ЭтапыБизнесПроцессов.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Ракета_ЭтапыБизнесПроцессов.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="8d16f563-ea7c-4b80-acd8-c883585304c9">
+      <name>ЗаказНаВход</name>
+      <description>Заказ на вход</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="a30919a5-9700-4f6d-9969-24b664548019">
+        <name>ЗаказНаВход_ОбработкаПолученныхДанных</name>
+        <description>Обработка полученных данных (Заказ на вход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000015</value>
+        </code>
+      </content>
+      <content id="c7a37f53-0832-4a4c-9647-d5e8b4d65d4a">
+        <name>ЗаказНаВход_Отправка</name>
+        <description>Отправка (Заказ на вход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000013</value>
+        </code>
+      </content>
+      <content id="3129d0b2-6c4f-4913-93e8-f1b726447af1">
+        <name>ЗаказНаВход_ОтправкаДополнительныхСведений</name>
+        <description>Отправка дополнительных сведений (Заказ на вход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000023</value>
+        </code>
+      </content>
+      <content id="857b1daf-3bcb-4cfb-aea8-66d8a39a66a2">
+        <name>ЗаказНаВход_Получение</name>
+        <description>Получение (Заказ на вход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000014</value>
+        </code>
+      </content>
+      <content id="197923bb-bfda-491c-9e08-346572fdfd9a">
+        <name>ЗаказНаВход_РегистрацияВОчередиКОтправке</name>
+        <description>Регистрация в очереди к отправке (Заказ на вход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000012</value>
+        </code>
+      </content>
+    </items>
+    <items id="93e3af50-7d45-4eff-ac32-64095e26f051">
+      <name>ЗаказНаВыход</name>
+      <description>Заказ на выход</description>
+      <code xsi:type="core:StringValue">
+        <value>000000005</value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="3260bac9-447a-4eac-8d6b-14457e69cfa8">
+        <name>ЗаказНаВыход_ОбработкаПолученныхДанных</name>
+        <description>Обработка полученных данных (Заказ на выход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000016</value>
+        </code>
+      </content>
+      <content id="1fd49d91-9265-445a-ba1e-25c8296a9ee0">
+        <name>ЗаказНаВыход_Отправка</name>
+        <description>Отправка (Заказ на выход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000017</value>
+        </code>
+      </content>
+      <content id="04daa574-510e-40fa-a001-523dcdb21d1e">
+        <name>ЗаказНаВыход_Получение</name>
+        <description>Получение (Заказ на выход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000018</value>
+        </code>
+      </content>
+      <content id="1a4161fe-7b41-4678-a45a-1149e355665e">
+        <name>ЗаказНаВыход_РегистрацияВОчередиКОтправке</name>
+        <description>Регистрация в очереди к отправке (Заказ на выход)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000019</value>
+        </code>
+      </content>
+    </items>
+    <items id="217d42fb-45c9-4f8a-99e3-f5360d0aa6d6">
+      <name>Контрагенты</name>
+      <description>Контрагенты</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="8c25a4c9-c8b4-42c5-8e3e-ee97beb3b2cc">
+        <name>Грузополучатели_ОтправкаПолучение</name>
+        <description>Отправка, получение (Грузополучатели)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000022</value>
+        </code>
+      </content>
+      <content id="2c96c84d-60a4-4d6d-85bc-76a0194d36de">
+        <name>Контрагенты_ОтправкаПолучение</name>
+        <description>Отправка, получение (Контрагенты)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000020</value>
+        </code>
+      </content>
+      <content id="45f1445c-c8ab-484e-880e-a68e8f176169">
+        <name>Поставщики_ОтправкаПолучение</name>
+        <description>Отправка, получение (Поставщики)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000021</value>
+        </code>
+      </content>
+      <content id="a3c749af-c37f-4a72-95dc-111fdc7e6b4d">
+        <name>Контрагенты_РегистрацияВОчередиКОтправке</name>
+        <description>Регистрация в очереди к отправке (Контрагенты)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000011</value>
+        </code>
+      </content>
+    </items>
+    <items id="eea4da2f-5055-4ca2-8022-ef6416a43634">
+      <name>Номенклатура</name>
+      <description>Номенклатура</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="2b71ab0b-c548-4431-9698-e37975cba9a4">
+        <name>Номенклатура_ОтправкаПолучение</name>
+        <description>Отправка, получение (Номенклатура)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000010</value>
+        </code>
+      </content>
+      <content id="2d11809f-094b-498f-9b44-cb850fc1d0c3">
+        <name>Номенклатура_РегистрацияВОчередиКОтправке</name>
+        <description>Регистрация в очереди к отправке (Номенклатура)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000009</value>
+        </code>
+      </content>
+    </items>
+    <items id="097c4ac7-20b0-49a6-979e-2e26132378ff">
+      <name>ОбщиеЭтапы</name>
+      <description>Общие этапы</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="f56f58a7-fb37-463e-a872-e7e42beb53b8">
+        <name>ОбщиеЭтапы_ЗавершениеПроцесса</name>
+        <description>Завершение процесса (Общие этапы)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000008</value>
+        </code>
+      </content>
+      <content id="126d9d01-ad8e-4179-a648-f3aefdb1658f">
+        <name>ОбщиеЭтапы_НачалоПроцесса</name>
+        <description>Начало процесса (Общие этапы)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000006</value>
+        </code>
+      </content>
+      <content id="809fae7b-1fba-4f8f-8d0f-a80ffab08fa4">
+        <name>ОбщиеЭтапы_ПроверкаВходящихДанных</name>
+        <description>Проверка входящих данных (Общие этапы)</description>
+        <code xsi:type="core:StringValue">
+          <value>000000007</value>
+        </code>
+      </content>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
